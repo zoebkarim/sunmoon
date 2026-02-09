@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sun & Moon</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="scene day" id="scene">
+      <div class="sun"></div>
+      <div class="moon"></div>
+
+      <main class="container">
+        <header class="header">
+          <h1 class="title">Sun & Moon</h1>
+          <p class="tagline">A website that shifts from day to night</p>
+        </header>
+
+        <section class="content">
+          <h2 class="greeting" id="greeting">Good morning ☀️</h2>
+
+          <p class="current-time" id="current-time">
+            Local time: <span id="time-text">--:--:--</span>
+          </p>
+
+          <p class="status" id="status">It's currently daytime.</p>
+
+          <button class="toggle-btn" id="toggle">Switch to Night 🌙</button>
+
+          <blockquote class="quote">
+            <p class="quote-text" id="quote-text">“All day and night I wish to be a DevSoc Trainee 🙏”</p>
+            <span class="quote-author" id="quote-author">- Zoeb</span>
+          </blockquote>
+        </section>
+
+        <footer class="footer">
+          <p id="footer-text">Day mode active</p>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
